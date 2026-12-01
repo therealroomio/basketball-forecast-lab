@@ -2,6 +2,19 @@
 
 Basketball Forecast Lab is a local workspace for making basketball forecasts and evaluating them against recorded outcomes. It includes a black-theme demo with fictional teams, players, and box scores.
 
+## Working example
+
+See the basketball research workflow in the hosted ParlAi app at [parlai.bet](https://parlai.bet/). The HyperFrames videos below show the homepage, the signed-in Board, and how ParlAi presents source coverage.
+
+| Product demo | Launch trailer | Brand reel |
+| --- | --- | --- |
+| [<img src="docs/media/parlai-product-demo.jpg" width="144" alt="ParlAi product demo preview">][parlai-demo-video] | [<img src="docs/media/parlai-launch-trailer.jpg" width="144" alt="ParlAi launch trailer preview">][parlai-trailer-video] | [<img src="docs/media/parlai-brand-reel.jpg" width="144" alt="ParlAi brand reel preview">][parlai-reel-video] |
+| [Play or download the demo (43 s)][parlai-demo-video] | [Play or download the trailer (15 s)][parlai-trailer-video] | [Play or download the reel (22 s)][parlai-reel-video] |
+
+[parlai-demo-video]: https://github.com/therealroomio/basketball-forecast-lab/releases/download/v0.1.0/parlai-product-demo.mp4
+[parlai-trailer-video]: https://github.com/therealroomio/basketball-forecast-lab/releases/download/v0.1.0/parlai-launch-trailer.mp4
+[parlai-reel-video]: https://github.com/therealroomio/basketball-forecast-lab/releases/download/v0.1.0/parlai-brand-reel.mp4
+
 ## Run the demo
 
 Install Node.js 24 and npm 11.20.0, then run:
@@ -54,4 +67,4 @@ This runs TypeScript checks, the model and evaluation tests, and the demo build.
 
 For setup and test guidance, see [CONTRIBUTING.md](CONTRIBUTING.md). For private vulnerability reporting, see [SECURITY.md](SECURITY.md).
 
-The project is released under [Apache 2.0](LICENSE). Dependencies retain their own licenses.
+The source code is released under [Apache 2.0](LICENSE). Dependencies retain their own licenses.
