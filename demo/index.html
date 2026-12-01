@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080c0a">
+  <meta name="description" content="Explore basketball forecasts and replay synthetic game results.">
+  <title>Basketball Forecast Lab</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#workspace">Skip to workspace</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <span class="brand"><span class="mark" aria-hidden="true">↗</span>Basketball Forecast Lab</span>
+      <span class="tag">Synthetic demo</span>
+    </div>
+  </header>
+  <main class="shell" id="workspace">
+    <div class="intro">
+      <h1 id="view-title">Forecast board</h1>
+      <p>Synthetic slate · Dec 1, 2026</p>
+    </div>
+    <nav id="views" aria-label="Workspace views">
+      <button type="button" data-view="board" aria-current="page">Board</button>
+      <button type="button" data-view="card">Card <span id="count">0</span></button>
+      <button type="button" data-view="results">Results</button>
+    </nav>
+    <div id="filters">
+      <label for="search">Find a player</label>
+      <input type="search" id="search" placeholder="Search players or teams">
+      <fieldset>
+        <legend>Statistic</legend>
+        <label><input type="radio" name="stat" value="PTS" checked><span>Points</span></label>
+        <label><input type="radio" name="stat" value="REB"><span>Rebounds</span></label>
+        <label><input type="radio" name="stat" value="AST"><span>Assists</span></label>
+        <label><input type="radio" name="stat" value="3PM"><span>Threes</span></label>
+      </fieldset>
+    </div>
+    <div id="content"></div>
+    <p id="status" class="sr-only" role="status"></p>
+    <noscript>The demo needs JavaScript to calculate forecasts.</noscript>
+  </main>
+  <footer class="shell">Fictional players and games. Estimated ranges illustrate the model and are not calibrated probabilities.</footer>
+</body>
+</html>
